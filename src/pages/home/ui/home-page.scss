@@ -1,0 +1,22 @@
+@use '@shared/styles' as *;
+
+.home-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px 16px;
+
+  @include text(m);
+  @include responsive(
+    padding,
+    (
+      tablet: 48px 32px,
+    )
+  );
+
+  &__title {
+    @include text(xl);
+  }
+}

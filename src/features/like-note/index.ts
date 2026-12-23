@@ -1,0 +1,1 @@
+export { LikeNoteButton } from './ui';

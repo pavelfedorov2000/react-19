@@ -1,0 +1,7 @@
+@use '@shared/styles' as *;
+
+.like-note-button-error {
+  color: var(--color-error);
+
+  @include text(s);
+}

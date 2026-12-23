@@ -1,0 +1,21 @@
+@use '@shared/styles' as *;
+
+.add-note-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  &__submit {
+    align-self: flex-start;
+  }
+
+  &__error {
+    color: var(--color-error);
+
+    @include text(s);
+
+    &:empty {
+      display: none;
+    }
+  }
+}
